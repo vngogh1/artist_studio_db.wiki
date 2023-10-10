@@ -1,1 +1,1 @@
-[Table Supports](table_supports.md)
+[Table Supports](table-supports.md)
