@@ -1,29 +1,21 @@
-<p data-line="0" class="code-line" dir="auto" style="margin-top: 0px; margin-bottom: 16px; position: relative; color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, system-ui, Ubuntu, &quot;Droid Sans&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Table<span> </span><code style="color: var(--vscode-textPreformat-foreground); font-family: var(--vscode-editor-font-family, &quot;SF Mono&quot;, Monaco, Menlo, Consolas, &quot;Ubuntu Mono&quot;, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, &quot;Courier New&quot;, monospace); font-size: 1em; line-height: 1.357em;">series</code><span> </span>holds values for the series name, description, and year range.</p><h3 data-line="2" class="code-line" dir="auto" id="keys" style="margin-top: 24px; font-weight: 600; margin-bottom: 16px; line-height: 1.25; font-size: 1.25em; position: relative; color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, system-ui, Ubuntu, &quot;Droid Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Keys:</h3><p data-line="3" class="code-line" dir="auto" style="margin-top: 0px; margin-bottom: 16px; position: relative; color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, system-ui, Ubuntu, &quot;Droid Sans&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">PRIMARY KEY:<span> </span><code style="color: var(--vscode-textPreformat-foreground); font-family: var(--vscode-editor-font-family, &quot;SF Mono&quot;, Monaco, Menlo, Consolas, &quot;Ubuntu Mono&quot;, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, &quot;Courier New&quot;, monospace); font-size: 1em; line-height: 1.357em;">id</code><span> </span>(referenced in<span> </span><code style="color: var(--vscode-textPreformat-foreground); font-family: var(--vscode-editor-font-family, &quot;SF Mono&quot;, Monaco, Menlo, Consolas, &quot;Ubuntu Mono&quot;, &quot;Liberation Mono&quot;, &quot;DejaVu Sans Mono&quot;, &quot;Courier New&quot;, monospace); font-size: 1em; line-height: 1.357em;">artworks</code><span> </span>table)<br>FOREIGN KEYS: None</p><h3 data-line="7" class="code-line" dir="auto" id="fields" style="margin-top: 24px; font-weight: 600; margin-bottom: 16px; line-height: 1.25; font-size: 1.25em; position: relative; color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, system-ui, Ubuntu, &quot;Droid Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Fields:</h3>
+Table `series` holds values for the series name, description, and year range.
 
-Field Name | Data Type | Description | Validations / Constraints | Example
--- | -- | -- | -- | --
-id | INT | Unique identifier for the series | Auto-increment by one from previous record's id | 1
-created_at | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | 2018-01-01 00:00:00
-updated_at | TIMESTAMP WITH TIME ZONE | Date and time of last update. | Auto updates with update_updated_at_column trigger. | 2018-01-01 00:00:00
-name | VARCHAR(255) | Name of the series | Requires a value | "The Series"
-description | TEXT | Description of the series | None | "A series of artworks"
-year_start | INT | Year the series started | > 0 and <= current year | 2018
-year_end | INT | Year the series ended | <= current year | 2018
-
-<h3 data-line="19" class="code-line" dir="auto" id="table-validations-and-constraints" style="margin-top: 24px; font-weight: 600; margin-bottom: 16px; line-height: 1.25; font-size: 1.25em; position: relative; color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, system-ui, Ubuntu, &quot;Droid Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Table validations and constraints:</h3><p data-line="20" class="code-line" dir="auto" style="margin-top: 0px; margin-bottom: 16px; position: relative; color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe WPC&quot;, &quot;Segoe UI&quot;, system-ui, Ubuntu, &quot;Droid Sans&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">None</p>Table series holds values for the series name, description, and year range.
-
-Keys:
-PRIMARY KEY: id (referenced in artworks table)
+### Keys:  
+PRIMARY KEY: `id` (referenced in `artworks` table)  
 FOREIGN KEYS: None
 
-Fields:
-Field Name	Data Type	Description	Validations / Constraints	Example
-id	INT	Unique identifier for the series	Auto-increment by one from previous record's id	1
-created_at	TIMESTAMP WITH TIME ZONE	Date and time of creation	Auto: current timestamp	2018-01-01 00:00:00
-updated_at	TIMESTAMP WITH TIME ZONE	Date and time of last update.	Auto updates with [update_updated_at_column](https://file+.vscode-resource.vscode-cdn.net/Users/christiancodes/Desktop/LEARNING/pg-sql/wiki/series.md#) trigger.	2018-01-01 00:00:00
-name	VARCHAR(255)	Name of the series	Requires a value	"The Series"
-description	TEXT	Description of the series	None	"A series of artworks"
-year_start	INT	Year the series started	> 0 and <= current year	2018
-year_end	INT	Year the series ended	<= current year	2018
-Table validations and constraints:
+
+### Fields:
+
+| Field Name | Data Type | Description | Validations / Constraints | Example |
+| ---------- | --------- | ----------- | ----------- | ------- |
+| `id` | INT | Unique identifier for the series | Auto-increment by one from previous record's `id` | 1 |
+| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | 2018-01-01 00:00:00 |
+| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update. | Auto updates with [update_updated_at_column](#) trigger.  | 2018-01-01 00:00:00 |
+| `name` | VARCHAR(255) | Name of the series | Requires a value | "The Series" |
+| `description` | TEXT | Description of the series | None | "A series of artworks" |
+| `year_start` | INT | Year the series started | > 0 and <= current year | 2018 |
+| `year_end` | INT | Year the series ended | <= current year | 2018 |
+
+### Table validations and constraints:  
 None
