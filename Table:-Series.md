@@ -17,5 +17,5 @@ FOREIGN KEYS: None
 | `year_start` | INT | Year the series started | > 0 and <= current year | 2018 |
 | `year_end` | INT | Year the series ended | <= current year | 2018 |
 
-### Table validations and constraints:  
+### Validations and Constraints:  
 None
