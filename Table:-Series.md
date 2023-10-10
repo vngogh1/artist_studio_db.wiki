@@ -1,4 +1,3 @@
-# SERIES 
 Table `series` holds values for the series name, description, and year range.
 
 ### Keys:  
