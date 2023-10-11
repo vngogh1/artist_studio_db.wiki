@@ -1,6 +1,6 @@
 <!-- * Top-level Sidebar -->
 ## Wiki Sidebar
-- [Artwork Tables](artwork_tables/Table-Group-1-Artwork)
+- [Artwork Tables](Table-Group-1-Artwork)
 
 ---
 - [People/Organizations Tables](people_organizations_tables/Table-Group-2-People-Organizations)
