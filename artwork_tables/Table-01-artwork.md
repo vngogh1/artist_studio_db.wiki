@@ -25,15 +25,17 @@ Brief summary of table
 
 ---
 ### Keys:  
-PRIMARY KEY: `id` (referenced in `example` table)  
-FOREIGN KEYS: `series_id` REFERENCES `series.id, `singular_attributes_id` REFERENCES `singular_attributes.id`
+PRIMARY KEY: `id` (referenced in  tables `example1`, `example2`, `example3`)  
+FOREIGN KEYS:  
+`series_id` REFERENCES `series.id`,  
+`singular_attributes_id` REFERENCES `singular_attributes.id`
 
 ---
 ### Fields:
 
 | Field Name | Data Type | Description | Validations / Constraints | Example |
 | ---------- | --------- | ----------- | ----------- | ------- |
-| `id` | INT | Unique identifier for the series | Auto-increment by one from previous record's `id` | 1 |
+| `id` | INT | Unique identifier | Auto-increment by one from previous record's `id` | 1 |
 | `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | 2018-01-01 00:00:00 |
 | `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update. | Auto updates with [`update_updated_at_column`](#) trigger.  | 2018-01-01 00:00:00 |
 | `catalog_number` | CHAR(14) | A unique string based on the studio's cataloging system  | Required, unique | "2005.02.015" |
