@@ -20,7 +20,7 @@ catalog_number CHAR(14) NOT NULL UNIQUE,
     artwork_storage_id INT REFERENCES artwork_storage (id),
 
  -->
-![artwork ERD](../assets/erd_images/artwork_test.png)
+![artwork ERD](../assets/erd_images/artwork_test)
 Brief summary of table
 
 ---
