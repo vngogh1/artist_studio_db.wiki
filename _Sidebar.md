@@ -1,2 +1,2 @@
 ## Wiki Sidebar
-- [Table: Supports](table-supports)
+- [Table: Supports](table-supports#fields)
