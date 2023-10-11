@@ -1,1 +1,2 @@
-[Table Supports](table-supports.md)
+## Wiki Sidebar
+- [Table: Supports](table-supports)
