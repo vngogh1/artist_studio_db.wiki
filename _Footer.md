@@ -1,1 +1,1 @@
-[HOME](Home) | [TABLE OF CONTENTS](Table-of-Contents) | [LICENSE](License) | [CONTRIBUTING](Contributing) | [CONTACT](Contact)
+[HOME](Home) | [TABLE OF CONTENTS](Table-of-Contents) | [LICENSE](License) | [CONTACT](Contact)
