@@ -25,7 +25,7 @@ Brief summary of table
 
 ---
 ### Keys:  
-PRIMARY KEY: `id` (referenced in  tables `example1`, `example2`, `example3`)  
+PRIMARY KEY: `id` (referenced in  tables `artwork_location`, `artwork_medium`, `artwork_support`, `damage`, `edition_meta`, `valuations`,`exhibitions_artworks`, `images_artwork`, `artwork_models`, `publication_artworks` )  
 FOREIGN KEYS:  
 `series_id` REFERENCES `series.id`,  
 `singular_attributes_id` REFERENCES `singular_attributes.id`
