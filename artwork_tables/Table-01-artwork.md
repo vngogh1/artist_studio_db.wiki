@@ -3,13 +3,13 @@
  The `artwork` table is the main table for the artwork database. It contains the basic information about the artwork. 
 
 ---
-### Keys:  
+## Keys:  
 PRIMARY KEY: `id` referenced in  tables
 - [`artwork_location`](#) (1:N)- join table tracks work's location and provenance
 - [`artwork_medium`](#) (1:N)- join table for the work's medium(s)
 - [`artwork_support`](#) (1:N)- join table for the work's support(s)
 - [`damage`](#) (1:N)- table of damage reports
-- [`edition_meta`](#) (1:1)- 1:1 table tracks overall edition information
+- [`edition_meta`](#) (1:1)- table tracks overall edition information
 - [`valuations`](#) (1:N)- table of monetary valuations
 - [`exhibitions_artworks`](#) (1:N)- join table links artwork to exhibitions
 - [`images_artwork`](#) (1:N)- join table links artwork to images
@@ -21,9 +21,7 @@ FOREIGN KEYS:
 - `singular_attributes_id` references [`singular_attributes.id`](#) (1:0..1)- table of object specific attributes
 - `artwork_storage_id` references [`artwork_storage.id`](#) (1:0..1)- table of studio storage locations
 
----
-### Fields:
-
+## Fields:
 | Field Name | Data Type | Description | Validations / Constraints | Example |
 | ---------- | --------- | ----------- | ----------- | ------- |
 | `id` | INT | Unique identifier | Auto-increment by one from previous record's `id` | 1 |
@@ -46,13 +44,20 @@ FOREIGN KEYS:
 | `singular_attributes_id` | INT | 1 - 1 join to a table of optional data | Optional Foreign Key: `singular_attributes.id` | 1 |
 | `artwork_storage_id` | INT | The studio storage location of the artwork | Optional Foreign Key: `artwork_storage.id` | 1 |
 
----
 ### Table validations and constraints:  
-If `category` is "Sculpture" then `depth_in` is required, else `depth_in` is optional.  
+- If `category` is "Sculpture" then `depth_in` is required, else `depth_in` is optional.  
 
----
 ### Added indexes:  
-`singular_attributes_id`
+- `singular_attributes_id`
+
+## Usage Scenarios:
+TBD... A quick section or examples that show typical queries or operations involving the table. 
+
+## FAQ:
+TBD... Commonly misunderstood points or areas of confusion. singular_attributes and edition_meta to be explained.
+
+## Record Lifecycle:
+TBD.. A brief mention of how records are generally added, updated, and deleted
 
 ---
 ### Change log:
