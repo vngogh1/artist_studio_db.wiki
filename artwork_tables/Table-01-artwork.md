@@ -41,7 +41,7 @@ FOREIGN KEYS:
 | `pieces_number` | INT | The number of pieces in the artwork | Required, must be greater than or equal to 1 | 3 |
 | `size_approximate` | BOOLEAN | Whether the size is approximate | Optional, default: `FALSE` | `TRUE` |
 | `size_irregular` | BOOLEAN | Whether the size is irregular | Optional, default: `FALSE` | `TRUE` |
-| `singular_attributes_id` | INT | 1 - 1 join to a table of optional data | Optional Foreign Key: `singular_attributes.id` | 1 |
+| `singular_attributes_id` | INT | 1:0..1 table of optional data | Optional Foreign Key: `singular_attributes.id` | 1 |
 | `artwork_storage_id` | INT | The studio storage location of the artwork | Optional Foreign Key: `artwork_storage.id` | 1 |
 
 ### Table validations and constraints:  
