@@ -10,13 +10,13 @@ FOREIGN KEYS:
 - none
 
 ## Fields:
-| Field Name | Data Type | Description | Validations / Constraints | Example |
-| ---------- | --------- | ----------- | ----------- | ------- |
-| `id` | INT | Unique identifier | Auto-increment by one from previous record's `id` | 1 |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | 2018-01-01 00:00:00 |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update. | Auto updates with [`update_updated_at_column`](#) trigger.  | 2018-01-01 00:00:00 |
-| `name` | VARCHAR(255) | A string naming a single art medium  | Required, unique | "charcoal" |
-| `description` | TEXT | A short description of the medium | Optional | "Friable burnt wood commonly used on paper. Needs fixative" |
+| Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
+| ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
+| `id` | INT | Unique identifier | Auto-increment by one from previous record's `id` | Primary Key | Auto-increment |
+| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp |  | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger |  | CURRENT_TIMESTAMP |
+| `name` | VARCHAR(255) | A string naming a single art medium | NOT NULL, UNIQUE |  |  |
+| `description` | TEXT | A short description of the medium | Optional |  |  |
 
 ### Table validations and constraints:  
 - none

@@ -22,27 +22,29 @@ FOREIGN KEYS:
 - `artwork_storage_id` references [`artwork_storage.id`](#) (1:0..1)- table of studio storage locations
 
 ## Fields:
-| Field Name | Data Type | Description | Validations / Constraints | Example |
-| ---------- | --------- | ----------- | ----------- | ------- |
-| `id` | INT | Unique identifier | Auto-increment by one from previous record's `id` | 1 |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | 2018-01-01 00:00:00 |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update. | Auto updates with [`update_updated_at_column`](#) trigger.  | 2018-01-01 00:00:00 |
-| `catalog_number` | CHAR(14) | A unique string based on the studio's cataloging system  | Required, unique | "2005.02.015" |
-| `title` | VARCHAR(255) | Title of the artwork | Required, Default: "Untitled" | "My title" |
-| `series_id` | INT | The series to which the artwork belongs | Optional Foreign Key: `series.id` | 1 |
-| `category` | artwork_category | The category of the artwork | Required , uses enum `artwork_category` | "Painting" |
-| `date_started` | DATE | The date the artwork was started | Optional, must be less than or equal to `date_completed` | 2018-01-01 |
-| `date_completed` | DATE | The date the artwork was completed | Required, must be less than or equal to `CURRENT_DATE` | 2018-01-02 |
-| `date_circa` | BOOLEAN | Whether the date is approximate | Optional, default: `FALSE` | `TRUE` |
-| `height_in` | NUMERIC(8, 4) | The height of the artwork in inches | Required, uses [`is_valid_fraction`](#) | 12.5 |
-| `width_in` | NUMERIC(8, 4) | The width of the artwork in inches | Required, uses [`is_valid_fraction`](#) | 12.5 |
-| `depth_in` | NUMERIC(8, 4) | The depth of the artwork in inches | Optional, uses [`is_valid_fraction`](#) | 12.5 |
-| `weight_lbs` | NUMERIC(5, 2) | The weight of the artwork in pounds | Optional | 12.5 |
-| `pieces_number` | INT | The number of pieces in the artwork | Required, must be greater than or equal to 1 | 3 |
-| `size_approximate` | BOOLEAN | Whether the size is approximate | Optional, default: `FALSE` | `TRUE` |
-| `size_irregular` | BOOLEAN | Whether the size is irregular | Optional, default: `FALSE` | `TRUE` |
-| `singular_attributes_id` | INT | 1:0..1 table of optional data | Optional Foreign Key: `singular_attributes.id` | 1 |
-| `artwork_storage_id` | INT | The studio storage location of the artwork | Optional Foreign Key: `artwork_storage.id` | 1 |
+| Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
+| ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
+| `id` | INT | Unique identifier | Auto-increment by one from previous record's `id` | Primary Key | Auto-increment |
+| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp |  | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger |  | CURRENT_TIMESTAMP |
+| `catalog_number` | CHAR(14) | A unique string based on the studio's cataloging system | NOT NULL, UNIQUE |  |  |
+| `title` | VARCHAR(255) | Title of the artwork | NOT NULL |  | "Untitled" |
+| `series_id` | INT | The series to which the artwork belongs | Optional Foreign Key: `series.id` | Foreign Key |  |
+| `category` | artwork_category | The category of the artwork | NOT NULL, uses enum `artwork_category` |  |  |
+| `date_started` | DATE | The date the artwork was started | Optional, must be less than or equal to `date_completed` |  |  |
+| `date_completed` | DATE | The date the artwork was completed | NOT NULL, must be less than or equal to `CURRENT_DATE` |  |  |
+| `date_circa` | BOOLEAN | Whether the date is approximate | Optional |  | `FALSE` |
+| `height_in` | NUMERIC(8, 4) | The height of the artwork in inches | NOT NULL, uses [`is_valid_fraction`](#) |  |  |
+| `width_in` | NUMERIC(8, 4) | The width of the artwork in inches | NOT NULL, uses [`is_valid_fraction`](#) |  |  |
+| `depth_in` | NUMERIC(8, 4) | The depth of the artwork in inches | Optional, uses [`is_valid_fraction`](#) |  | NULL |
+| `weight_lbs` | NUMERIC(5, 2) | The weight of the artwork in pounds | Optional |  |  |
+| `pieces_number` | INT | The number of pieces in the artwork | NOT NULL, must be greater than or equal to 1 |  | 1 |
+| `size_approximate` | BOOLEAN | Whether the size is approximate | Optional |  | `FALSE` |
+| `size_irregular` | BOOLEAN | Whether the size is irregular | Optional |  | `FALSE` |
+| `singular_attributes_id` | INT | 1:0..1 table of optional data | Optional Foreign Key: `singular_attributes.id` | Foreign Key |  |
+| `artwork_storage_id` | INT | The studio storage location of the artwork | Optional Foreign Key: `artwork_storage.id` | Foreign Key |  |
+
+
 
 ### Table validations and constraints:  
 - If `category` is "Sculpture" then `depth_in` is required, else `depth_in` is optional.  
@@ -54,7 +56,9 @@ FOREIGN KEYS:
 TBD... A quick section or examples that show typical queries or operations involving the table. 
 
 ## FAQ:
-TBD... Commonly misunderstood points or areas of confusion. singular_attributes and edition_meta to be explained.
+What is the singular_attributes_id field for?
+Can a piece belong to more than one series?
+What is the difference between artwork_storage_id field and the artwork_location table?
 
 ## Record Lifecycle:
 TBD.. A brief mention of how records are generally added, updated, and deleted
