@@ -1,6 +1,6 @@
 # Singular Attributes Table
 
-![singular attributes ERD](../assets/erd_images/singular_attributes_ERD.png)
+![singular attributes ERD](assets/erd_images/singular_attributes_ERD.png)
  The `singular_attributes table serves as a repository for the distinctive characteristics of individual art pieces, applicable to both singular artworks and those that are part of an edition. It captures specific details such as signatures, inscriptions, and their locations, which are intrinsic to the authenticity and identity of each piece. Additionally, the table tracks the current status of the artwork, including its availability for exhibition and purchase, its condition, and whether it is framed, enabling a detailed inventory of each item's unique properties and exhibition readiness.
 
 ## Keys

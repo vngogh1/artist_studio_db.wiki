@@ -1,6 +1,6 @@
 # Series Table
 
-![artwork ERD](../assets/erd_images/series_ERD.png)  
+![artwork ERD](assets/erd_images/series_ERD.png)  
 Table `series` holds values for the series name, description, and year range.
 
 ## Keys

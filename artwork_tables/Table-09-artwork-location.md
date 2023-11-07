@@ -1,6 +1,6 @@
 # Artwork - Location Table
 
-![table ERD](../assets/erd_images/artwork_location_ERD.png)  
+![table ERD](assets/erd_images/artwork_location_ERD.png)  
  Table description
 
 ---

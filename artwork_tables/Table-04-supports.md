@@ -1,6 +1,6 @@
 # Supports Table
 
-![supports ERD](../assets/erd_images/supports_ERD.png)  
+![supports ERD](assets/erd_images/supports_ERD.png)  
 Table `supports` is a lookup table that holds the names and descriptions of supports. A support is the fundamental material the art object is made of. Examples include canvas, or paper (for 2D works) and bronze or marble for sculpture.
 
 ## Keys

@@ -1,6 +1,6 @@
 # Valuations Table
 
-![table ERD](../assets/erd_images/valuations_ERD.png)  
+![table ERD](assets/erd_images/valuations_ERD.png)  
 The `valuations` table tracks the appraised value of artworks and editions over time, providing a historical record of their assessed worth. Each row in the table represents a unique valuation event, which can be associated with an artwork or an edition, and may involve an appraising organization or individual. The table includes details such as the type of valuation, the date it was conducted, and descriptive notes, offering a comprehensive overview of the artwork's or edition's value trajectory.
 
 ---

@@ -1,6 +1,6 @@
 # Artwork - Medium Table
 
-![artwork-medium ERD](../assets/erd_images/artwork_medium_erd.png)  
+![artwork-medium ERD](assets/erd_images/artwork_medium_erd.png)  
  The `artwork_medium` table joins the `artwork` and `mediums`.
 
 ## Keys

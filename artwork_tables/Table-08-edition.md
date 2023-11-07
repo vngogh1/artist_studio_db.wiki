@@ -1,6 +1,6 @@
 # Edition Table
 
-![edition ERD](../assets/erd_images/edition_ERD.png)  
+![edition ERD](assets/erd_images/edition_ERD.png)  
  The `edition` table records a single edition of an editioned artwork. 
 
 ---

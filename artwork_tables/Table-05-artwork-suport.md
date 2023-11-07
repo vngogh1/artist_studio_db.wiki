@@ -1,6 +1,6 @@
 # Artwork-Support Table
 
-![artwork ERD](../assets/erd_images/artwork_support_ERD.png)  
+![artwork ERD](assets/erd_images/artwork_support_ERD.png)  
  The `artwork_support` table joins the `artwork` and `supports`. 
 
 ## Keys

@@ -1,6 +1,6 @@
 # Mediums Table
 
-![mediums ERD](../assets/erd_images/mediums_ERD.png)  
+![mediums ERD](assets/erd_images/mediums_ERD.png)  
  The `mediums` table holds the names an optional descriptions of art mediums. It is joined to the `artworks` table through the `artwork_mediums` table.
 
 ## Keys

@@ -1,6 +1,6 @@
 # Artwork Storage Table
 
-![table ERD](../assets/erd_images/artwork_storage_ERD.png)  
+![table ERD](assets/erd_images/artwork_storage_ERD.png)  
  `artwork_storage` specifies how and where the piece is stored within the studio.
 
 ---

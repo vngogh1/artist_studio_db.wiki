@@ -1,6 +1,6 @@
 # Edition-Meta Table
 
-![edition_meta ERD](../assets/erd_images/edition_meta_ERD.png)  
+![edition_meta ERD](assets/erd_images/edition_meta_ERD.png)  
 The `edition-meta` records the  participants in an edition of an artwork-- a publisher and manufacturer. It also defines the totals for the different types of reproductions within the editioned work and whether the edition production is complete.
 
 ## Keys

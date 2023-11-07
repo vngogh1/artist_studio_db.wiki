@@ -1,6 +1,6 @@
 # Artwork Damage Table
 
-![table ERD](../assets/erd_images/damage_ERD.png)  
+![table ERD](assets/erd_images/damage_ERD.png)  
  Table description
 
 ## Keys
