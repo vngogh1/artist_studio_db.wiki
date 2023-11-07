@@ -1,8 +1,10 @@
-![table ERD](#)  
+# Artwork Damage Table
+
+![table ERD](../assets/erd_images/damage_ERD.png)  
  Table description
 
----
-## Keys:  
+## Keys
+
 PRIMARY KEY: `id` referenced in  tables
 - [`artwork`](#) (1:N)- brief description
 - [`edition`](#) (1:N)- brief description

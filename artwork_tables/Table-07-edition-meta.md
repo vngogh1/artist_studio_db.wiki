@@ -1,18 +1,20 @@
-![edition_meta ERD](#)  
+# Edition-Meta Table
+
+![edition_meta ERD](../assets/erd_images/edition_meta_ERD.png)  
 The `edition-meta` records the  participants in an edition of an artwork-- a publisher and manufacturer. It also defines the totals for the different types of reproductions within the editioned work and whether the edition production is complete.
 
----
-## Keys:  
-PRIMARY KEY: `id` referenced in  tables
-- [`edition`](#) (1:N)- a table to record specific pieces in an edition
+## Keys
 
+- **PRIMARY KEY**: `id` referenced in tables
+  - [`edition`](Table-08-edition.md) (1:N)- a table to record specific pieces in an edition
 
-FOREIGN KEYS:  
-- `artwork_id` references [`artwork.id`](#) (1:1)- the artwork record which this edition is for 
-- `publisher_id` references [`organization.id`](#) (1:0..1)- a table of organizations
-- `manufacturer_id` references [`organization.id`](#) (1:0..1)- a table of organizations
+- **FOREIGN KEYS**:  
+  - `artwork_id` references [`artwork.id`](Table-01-artwork.md) (1:1)- the artwork record which this edition is for
+  - `publisher_id` references [`organization.id`](#) (1:0..1)- a table of organizations
+  - `manufacturer_id` references [`organization.id`](#) (1:0..1)- a table of organizations
 
-## Fields:
+## Fields
+
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
 | `id` | INT | Unique identifier for the edition metadata | Auto-increment by one from previous record's `id` | Primary Key | Auto-increment |
@@ -32,27 +34,29 @@ FOREIGN KEYS:
 | `is_completed` | BOOLEAN | Indicates if the edition is complete | NOT NULL |  | `TRUE` |
 | `notes` | TEXT | Additional notes |  |  |  |
 
+## Table validations and Constraints
 
+- None
 
+## Added Indexes
 
-
-### Table validations and constraints:  
-- None 
-
-### Added indexes:  
 - `artwork_id`
 
-## Usage Scenarios:
-TBD... A quick section or examples that show typical queries or operations involving the table. 
+## Usage Scenarios
 
-## FAQ:
-What is the distinction between the edition_meta and the edition table?
-How does the edition_meta table relate to the artwork table?
-What is the distinction between the publisher and the manufacturer?
-What is the distinction between the different types of proofs?
+- TBD... A quick section or examples that show typical queries or operations involving the table.
 
-## Record Lifecycle:
-TBD.. A brief mention of how records are generally added, updated, and deleted
+## FAQ
+
+- What is the distinction between the edition_meta and the edition table?
+- How does the edition_meta table relate to the artwork table?
+- What is the distinction between the publisher and the manufacturer?
+- What is the distinction between the different types of proofs?
+
+## Record Lifecycle
+
+- TBD.. A brief mention of how records are generally added, updated, and deleted
 
 ---
-### Change log:
+
+### Change log

@@ -1,4 +1,6 @@
-![table ERD](#)  
+# Artwork - Location Table
+
+![table ERD](../assets/erd_images/artwork_location_ERD.png)  
  Table description
 
 ---
@@ -20,7 +22,7 @@ FOREIGN KEYS:
 | `org_location_id` | INT | Foreign key referencing the organization location |  | Foreign Key |  |
 | `person_id` | INT | Foreign key referencing the person |  | Foreign Key |  |
 | `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation |  |  | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update |  |  | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update |Auto updates with [`update_updated_at_column`](#) trigger |  | CURRENT_TIMESTAMP |
 | `location_type` | `location_type` | Type of location relationship | NOT NULL |  | `in storage` |
 | `is_current_location` | BOOLEAN | Indicates if this is the current location |  |  | `FALSE` |
 | `movement_date` | DATE | Date of movement |  |  |  |

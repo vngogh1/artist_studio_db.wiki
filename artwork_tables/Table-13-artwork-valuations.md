@@ -1,4 +1,6 @@
-![table ERD](#)  
+# Valuations Table
+
+![table ERD](../assets/erd_images/valuations_ERD.png)  
 The `valuations` table tracks the appraised value of artworks and editions over time, providing a historical record of their assessed worth. Each row in the table represents a unique valuation event, which can be associated with an artwork or an edition, and may involve an appraising organization or individual. The table includes details such as the type of valuation, the date it was conducted, and descriptive notes, offering a comprehensive overview of the artwork's or edition's value trajectory.
 
 ---
@@ -25,32 +27,41 @@ The `valuations` table tracks the appraised value of artworks and editions over 
 | `valuation_date` | DATE | Date of the valuation |  |  |  |
 | `valuation_description` | TEXT | Description of the valuation |  |  |  |
 
-
 ### Table validations and constraints:  
 - An organization or person must be present for the valuation record
+  
 ```sql
 CHECK (
   (CASE WHEN organization_id IS NOT NULL THEN 1 ELSE 0 END) +
   (CASE WHEN person_id IS NOT NULL THEN 1 ELSE 0 END) = 1
 )
 ```
+
 - An artwork or edition must be present for the valuation record
+  
 ```sql
 CHECK (
   (CASE WHEN artwork_id IS NOT NULL THEN 1 ELSE 0 END) +
   (CASE WHEN edition_id IS NOT NULL THEN 1 ELSE 0 END) = 1
 )
 ```
-### Added indexes:  
+
+## Added indexes
+
 - none
 
-## Usage Scenarios:
-TBD... A quick section or examples that show typical queries or operations involving the table. 
+## Usage Scenarios
 
-## FAQ:
-TBD... Commonly misunderstood points or areas of confusion.
-## Record Lifecycle:
+- TBD... A quick section or examples that show typical queries or operations involving the table. 
+
+## FAQ
+
+- TBD... Commonly misunderstood points or areas of confusion.
+
+## Record Lifecycle
+
 TBD.. A brief mention of how records are generally added, updated, and deleted
 
 ---
-### Change log:
+
+### Change log

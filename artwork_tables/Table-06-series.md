@@ -1,11 +1,16 @@
-![artwork ERD](assets/erd_images/series.png)  
+# Series Table
+
+![artwork ERD](../assets/erd_images/series_ERD.png)  
 Table `series` holds values for the series name, description, and year range.
 
-### Keys:  
-PRIMARY KEY: `id` (referenced in `artworks` table)  
-FOREIGN KEYS: None
+## Keys
 
-### Fields:
+- **PRIMARY KEY**: `id` referenced in
+  - `artworks` table (1:N)- a series can have many artworks  
+- **FOREIGN KEYS**:
+  - None
+
+## Fields
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
@@ -17,5 +22,26 @@ FOREIGN KEYS: None
 | `year_start` | INT | Year the series started | > 0 and <= current year |  |  |
 | `year_end` | INT | Year the series ended | <= current year |  |  |
 
-### Table Validations and Constraints:  
-None
+## Table Validations and Constraints
+
+- None
+
+## Added Indexes
+
+- None
+
+## Usage Scenarios
+
+- TBD... A quick section or examples that show typical queries or operations involving the table.
+
+## FAQ
+
+- TBD... Commonly misunderstood points or areas of confusion.
+
+## Record Lifecycle
+
+- TBD.. A brief mention of how records are generally added, updated, and deleted
+
+---
+
+### Change log
