@@ -1,1 +1,1 @@
-The following tables comprise the artworks scope of the project. The tables are listed in alphabetical order.
+The following tables comprise the artworks scope of the project.

@@ -4,22 +4,22 @@
 
 ---
 ## Keys:  
-PRIMARY KEY: `id` referenced in  tables
-- [`artwork_location`](#) (1:N)- join table tracks work's location and provenance
-- [`artwork_medium`](#) (1:N)- join table for the work's medium(s)
-- [`artwork_support`](#) (1:N)- join table for the work's support(s)
-- [`damage`](#) (1:N)- table of damage reports
-- [`edition_meta`](#) (1:1)- table tracks overall edition information
-- [`valuations`](#) (1:N)- table of monetary valuations
-- [`exhibitions_artworks`](#) (1:N)- join table links artwork to exhibitions
-- [`images_artwork`](#) (1:N)- join table links artwork to images
-- [`artwork_models`](#) (1:N)- join table links artwork to models or subjects
-- [`publication_artworks`](#) (1:N)- join table links artwork to publications
+- **PRIMARY KEY**: `id` referenced in  tables
+  - [`artwork_location`](#) (1:N)- join table tracks work's location and provenance
+  - [`artwork_medium`](#) (1:N)- join table for the work's medium(s)
+  - [`artwork_support`](#) (1:N)- join table for the work's support(s)
+  - [`damage`](#) (1:N)- table of damage reports
+  - [`edition_meta`](#) (1:1)- table tracks overall edition information
+  - [`valuations`](#) (1:N)- table of monetary valuations
+  - [`exhibitions_artworks`](#) (1:N)- join table links artwork to exhibitions
+  - [`images_artwork`](#) (1:N)- join table links artwork to images
+  - [`artwork_models`](#) (1:N)- join table links artwork to models or subjects
+  - [`publication_artworks`](#) (1:N)- join table links artwork to publications
 
-FOREIGN KEYS:  
-- `series_id` references [`series.id`](#) (1:0..1)- related series 
-- `singular_attributes_id` references [`singular_attributes.id`](#) (1:0..1)- table of object specific attributes
-- `artwork_storage_id` references [`artwork_storage.id`](#) (1:0..1)- table of studio storage locations
+- **FOREIGN KEYS**:  
+  - `series_id` references [`series.id`](#) (1:0..1)- related series 
+  - `singular_attributes_id` references [`singular_attributes.id`](#) (1:0..1)- table of object specific attributes
+  - `artwork_storage_id` references [`artwork_storage.id`](#) (1:0..1)- table of studio storage locations
 
 ## Fields:
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |

@@ -1,11 +1,11 @@
-![artwork ERD](assets/erd_images/artwork_tables.png)  
+![artwork-medium ERD](assets/erd_images/artwork_medium_erd.png)  
  The `artwork_medium` table joins the `artwork` and `mediums`. 
 
 ---
 ## Keys:  
-PRIMARY KEY: composite key of `artwork_id` and `medium_id`
+- **PRIMARY KEY**: composite key of `artwork_id` and `medium_id`
 
-FOREIGN KEYS:
+- **FOREIGN KEYs**:
 - `artwork_id` references `artwork.id` (1:N)- related artwork
 - `medium_id` references `mediums.id` (1:N)- related medium
 
