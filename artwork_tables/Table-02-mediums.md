@@ -25,15 +25,15 @@ The `mediums` table holds the names and optional descriptions of art mediums. It
   </thead>
   <tbody>
     <tr>
-      <td>`id`</td>
+      <td><code>id</code></td>
       <td>INT</td>
       <td>Unique identifier</td>
-      <td>Auto-increment by one from the previous record's `id`</td>
+      <td>Auto-increment by one from the previous record's <code>id</code></td>
       <td>Primary Key</td>
       <td>Auto-increment</td>
     </tr>
     <tr>
-      <td>`created_at`</td>
+      <td><code>created_at</code></td>
       <td>TIMESTAMP WITH TIME ZONE</td>
       <td>Date and time of creation</td>
       <td>Auto: current timestamp</td>
@@ -41,15 +41,15 @@ The `mediums` table holds the names and optional descriptions of art mediums. It
       <td>CURRENT_TIMESTAMP</td>
     </tr>
     <tr>
-      <td>`updated_at`</td>
+      <td><code>updated_at</code></td>
       <td>TIMESTAMP WITH TIME ZONE</td>
       <td>Date and time of the last update</td>
-      <td>Auto updates with <a href="#">`update_updated_at_column`</a> trigger</td>
+      <td>Auto updates with <code>update_updated_at_column</code> trigger</td>
       <td></td>
       <td>CURRENT_TIMESTAMP</td>
     </tr>
     <tr>
-      <td>`name`</td>
+      <td><code>name</code></td>
       <td>VARCHAR(255)</td>
       <td>A string naming a single art medium</td>
       <td>NOT NULL, UNIQUE</td>
@@ -57,7 +57,7 @@ The `mediums` table holds the names and optional descriptions of art mediums. It
       <td></td>
     </tr>
     <tr>
-      <td>`description`</td>
+      <td><code>description</code></td>
       <td>TEXT</td>
       <td>A short description of the medium</td>
       <td>Optional</td>
@@ -66,6 +66,7 @@ The `mediums` table holds the names and optional descriptions of art mediums. It
     </tr>
   </tbody>
 </table>
+
 
 ### Table validations and constraints:  
 - none
