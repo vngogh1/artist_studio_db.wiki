@@ -1,6 +1,6 @@
 # Artwork Table
 
-![artwork ERD](../assets/erd_images/artwork_tables.png)  
+![artwork ERD](assets/erd_images/artwork_tables.png)  
  The `artwork` table is the main table for the artwork database. It contains the basic information about the artwork.
 
 ## Keys
