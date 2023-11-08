@@ -27,20 +27,18 @@
 
 ## Table validations and constraints
 
-- A brief description of any table validations or constraints
+- A brief description of any table validations or table constraints
 <!-- constraint code here -->
-```sql
-```
 
 ### Added indexes
 <!--  Name fields with additional indexes -->
 - `example_field`
 
 ## Usage Scenarios
-<!-- TBD... A quick section or examples that show typical queries or operations involving the table.  -->
+<!-- A quick section or examples that show typical queries or operations involving the table.  -->
 
 ## FAQ
-
+<!-- Various questions that may come up regarding the table -->
 <details>
 <summary>Question 1</summary>
 Answer for Question 1
@@ -57,7 +55,7 @@ Answer for Question 3
 </details>
 
 ## Record Lifecycle
-<!-- TBD.. A brief mention of how records are generally added, updated, and deleted -->
+<!-- A brief mention of how records are generally added, updated, and deleted -->
 
 ---
 
