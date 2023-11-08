@@ -6,7 +6,7 @@
 ## Keys
 
 - **PRIMARY KEY**: `id` referenced in table
-  - [`artwork_medium`](#) (1:N)- join table between artworks and mediums
+  - [`artwork_medium`](Table-03-artwork-medium.md) (1:N)- join table between artworks and mediums
 
 - **FOREIGN KEYS**:
   - none
@@ -21,11 +21,11 @@
 | `name` | VARCHAR(255) | A string naming a single art medium | NOT NULL, UNIQUE |  |  |
 | `description` | TEXT | A short description of the medium | Optional |  |  |
 
-### Table validations and constraints
+## Table validations and constraints
 
 - none
 
-### Added indexes
+## Added indexes
 
 - none
 

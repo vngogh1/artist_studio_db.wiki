@@ -75,7 +75,6 @@ Test syntax for collapsible section
 Test syntax for collapsible section
 </details>
 
-
 ## Record Lifecycle
 
 TBD.. A brief mention of how records are generally added, updated, and deleted
