@@ -6,21 +6,21 @@
 ## Keys
 
 - **PRIMARY KEY**: `id` referenced in tables
-  - [`artwork_location`](Table-09-artwork-location.md) (1:N)- join table tracks work's location and provenance
-  - [`artwork_medium`](Table-03-artwork-medium.md) (1:N)- join table for the work's medium(s)
-  - [`artwork_support`](Table-05-artwork-suport.md) (1:N)- join table for the work's support(s)
-  - [`damage`](Table-11-artwork-damage.md) (1:N)- table of damage reports
-  - [`edition_meta`](Table-07-edition-meta.md) (1:1)- table tracks overall edition information
-  - [`valuations`](Table-13-artwork-valuations.md) (1:N)- table of monetary valuations
-  - [`exhibitions_artworks`](#) (1:N)- join table links artwork to exhibitions
-  - [`images_artwork`](#) (1:N)- join table links artwork to images
-  - [`artwork_models`](#) (1:N)- join table links artwork to models or subjects
-  - [`publication_artworks`](#) (1:N)- join table links artwork to publications
+  - [`artwork_location`](109-artwork-location) (1:N)- join table tracks work's location and provenance
+  - [`artwork_medium`](103-artwork-medium) (1:N)- join table for the work's medium(s)
+  - [`artwork_support`](105-artwork-suport) (1:N)- join table for the work's support(s)
+  - [`damage`](111-damage) (1:N)- table of damage reports
+  - [`edition_meta`](107-edition-meta) (1:1)- table tracks overall edition information
+  - [`valuations`](113-valuations) (1:N)- table of monetary valuations
+  - [`exhibitions_artworks`](../exhibition_tables/302-exhibitions_artworks) (1:N)- join table links artwork to exhibitions
+  - [`images_artwork`](../image_tables/502-images_artwork.md) (1:N)- join table links artwork to images
+  - [`artwork_models`](../people_organizations_tables/205-artwork_models.md) (1:N)- join table links artwork to models or subjects
+  - [`publication_artworks`](../publication_tables/402-publications_artworks.md) (1:N)- join table links artwork to publications
 
 - **FOREIGN KEYS**:  
-  - `series_id` references [`series.id`](Table-06-series.md) (1:0..1)- related series 
-  - `singular_attributes_id` references [`singular_attributes.id`](Table-10-singular-attributes.md) (1:0..1)- table of object specific attributes
-  - `artwork_storage_id` references [`artwork_storage.id`](Table-12-artwork-storage.md) (1:0..1)- table of studio storage locations
+  - `series_id` references [`series.id`](106-series.md) (1:0..1)- related series 
+  - `singular_attributes_id` references [`singular_attributes.id`](110-singular-attributes.md) (1:0..1)- table of object specific attributes
+  - `artwork_storage_id` references [`artwork_storage.id`](112-artwork-storage.md) (1:0..1)- table of studio storage locations
 
 ## Fields
 
@@ -44,7 +44,7 @@
 | `size_approximate` | BOOLEAN | Whether the size is approximate | Optional |  | `FALSE` |
 | `size_irregular` | BOOLEAN | Whether the size is irregular | Optional |  | `FALSE` |
 | `singular_attributes_id` | INT | 1:0..1 table of optional data | Optional Foreign Key: `singular_attributes.id` | Foreign Key |  |
-| `artwork_storage_id` | INT | The studio storage location of the artwork | Optional Foreign Key: `artwork_storage.id` | Foreign Key |  |
+| `artwork_storage_id` | INT | The in-studio storage location of the artwork | Optional Foreign Key: `artwork_storage.id` | Foreign Key |  |
 
 ### Table validations and constraints
 

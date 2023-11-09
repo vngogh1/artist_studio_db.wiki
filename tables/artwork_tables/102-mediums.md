@@ -1,12 +1,12 @@
 # Mediums Table
 
 ![mediums ERD](assets/erd_images/mediums_ERD.png)  
- The `mediums` table holds the names an optional descriptions of art mediums. It is joined to the `artworks` table through the `artwork_mediums` table.
+ The `mediums` table holds the name and optional descriptions of art mediums. It is joined to the [`artwork`](101-artwork) table through the [`artwork_medium`](103-artwork-medium)  join table.
 
 ## Keys
 
 - **PRIMARY KEY**: `id` referenced in table
-  - [`artwork_medium`](Table-03-artwork-medium.md) (1:N)- join table between artworks and mediums
+  - [`artwork_medium`](103-artwork-medium) (1:N)- join table between artworks and mediums
 
 - **FOREIGN KEYS**:
   - none
