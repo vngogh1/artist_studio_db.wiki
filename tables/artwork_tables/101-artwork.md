@@ -54,15 +54,6 @@
 CHECK ((category = 'sculpture' AND depth_in > 0) OR (category != 'sculpture' AND (depth_in IS NULL OR depth_in > 0)))
 ```
 
-### Added indexes
-
-- 'catalog_number'
-- `singular_attributes_id`
-
-## Usage Scenarios
-
-TBD... A quick section or examples that show typical queries or operations involving the table.
-
 ## FAQ
 
 <details>
@@ -80,9 +71,6 @@ Test syntax for collapsible section
 Test syntax for collapsible section
 </details>
 
-## Record Lifecycle
-
-TBD.. A brief mention of how records are generally added, updated, and deleted
 
 ---
 
