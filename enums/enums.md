@@ -1,10 +1,12 @@
 # Enums
 
-## `artwork_category`
+## artwork_category
 
-- Drawing
-- Painting
-- Printmaking
-- Sculpture
-- Digital
+used in [`artworks.category`](101-artwork)
 
+- drawing
+- painting
+- printmaking
+- sculpture
+- photography
+- digital
