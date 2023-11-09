@@ -10,8 +10,8 @@
   - `support_id`
 
 - **FOREIGN KEYS**:
-  - `artwork_id` references `artwork.id` (1:N)- related artwork
-  - `support_id` references `supports.id` (1:N)- related support
+  - `artwork_id` references [`artwork.id`](101-artwork.md) (1:N)- related artwork
+  - `support_id` references [`supports.id`](104-supports.md) (1:N)- related support
 
 ## Fields
 
@@ -28,7 +28,8 @@
 
 ## Added indexes
 
-- none
+- 'artwork_id'
+- 'support_id'
 
 ## Usage Scenarios
 
@@ -36,11 +37,17 @@ TBD... A quick section or examples that show typical queries or operations invol
 
 ## FAQ
 
-TBD... Commonly misunderstood points or areas of confusion.
+<details>
+<summary>The artwork_medium join table has a 'is_primary' boolean.  Why is this omitted for the artwork_support join table?</summary>
+When dealing with multiple-supports for an artwork, common practice gives no hierarchy to supports.
+</details>
 
 ## Record Lifecycle
 
-TBD.. A brief mention of how records are generally added, updated, and deleted
+- **Create:** When a new artwork is created, a record is created in the `artwork_support` table to link the artwork to its support(s).
+- **Read:** To view an artwork's support(s), a query is performed against the `artwork_support` table by the `artwork_id`. This can be used to display support details in studio applications or for reporting purposes.
+- **Update:** It is best practice to not update records in this table.  If a support is no longer used by an artwork, the record should be deleted and a new record created for the new support.
+- **Delete:** When an artwork is no longer in use or was added in error, its record can be deleted from the `artwork_support` table. Care must be taken to ensure that no artworks are currently associated with the support to maintain referential integrity.
 
 ---
-### Change log:
+### Change log

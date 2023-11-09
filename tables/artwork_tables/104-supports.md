@@ -6,7 +6,7 @@ Table `supports` is a lookup table that holds the names and descriptions of supp
 ## Keys
 
 - **PRIMARY KEY**: `id` referenced in table
-  - [`artwork_support`](Table-05-artwork-support.md) (1:N)- join table between artwork and support(s)
+  - [`artwork_support`](105-artwork-support.md) (1:N)- join table between artwork and support(s)
 - **FOREIGN KEYS**:
   - None
 
@@ -30,15 +30,23 @@ Table `supports` is a lookup table that holds the names and descriptions of supp
 
 ## Usage Scenarios
 
-TBD... A quick section or examples that show typical queries or operations involving the table. 
+This table is used to store information about the supports used in the studio. It can be used to query for all artworks that use a particular support or to find the support used by a particular artwork. Additionally, the description field can be used for optional hover text or to provide additional information about the support.
 
 ## FAQ
 
-TBD... Commonly misunderstood points or areas of confusion.
+<details>
+<summary>What is the difference between a medium and a support?</summary>
+A medium is manipulated upon a support.  For example, oil paint is a medium that is applied to a canvas support. A support is what the art object is built from and the medium is what is applied to the support. In the case of a sculpture, the support is what the sculpture is cast or carved from. A plaster cast sculpture with paint applied to it would have a plaster support and a paint medium.
+</details>
+
+<details>
+<summary>How are multiple supports related to an artwork?</summary>
+An artwork can have multiple supports. For example, a painting on paper may be mounted on panel. In this case, the artwork would be linked to both the paper and canvas supports through the [`artwork_support`](Table-05-artwork-support.md) join table.
 
 ## Record Lifecycle
 
 TBD.. A brief mention of how records are generally added, updated, and deleted
 
 ---
-### Change log:
+
+### Change log

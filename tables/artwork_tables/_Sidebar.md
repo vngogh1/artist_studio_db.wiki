@@ -1,9 +1,9 @@
 **Tables**
 
 ---
-[Artwork Tables Summary:](100-artwork-summary.md)  
+[Table Group: Artwork](100-artwork-summary)  
 
-- [Artwork](101-artwork.md)
+- [Artwork](101-artwork)
 - [Mediums](102-mediums)
 - [Artwork-Medium](103-artwork-medium)
 - [Supports](104-supports)
@@ -19,13 +19,13 @@
 - [Artwork Sequence](114-artwork-sequence)
 
 ---
-[People/Organizations Tables:](../people_organizations_tables/Table-Group-2-People-Organizations)
+[Table Group: People/Organizations](200-people-organizations-summary)
 
 ---
-[Exhibitions Tables:](../exhibition_tables/Table-Group-3-Exhibitions)
+[Table Group: Exhibitions](300-exhibitions-summary)
 
 ---
-[Publications Tables:](../publication_tables/Table-Group-4-Publications)
+[Table Group: Publications](400-publications-summary)
 
 ---
-[Images Tables:](../image_tables/Table-Group-5-Images)
+[Table Group: Images](500-images-summary)
