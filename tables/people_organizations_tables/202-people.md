@@ -1,7 +1,8 @@
 # People Table
 
-![People ERD](#) 
-The `people` table holds the basic information about individuals associated with the art studio. It stores their first and last names and includes metadata fields for tracking the creation and updates of each record.
+![People ERD](#)
+
+`people` is a simple but widely referenced table that stores a person's first and last name along with a unique id. It is referenced throughout the database to establish ownership of artworks, collaboration on exhibitions, authorship in publications, among various other relationships.
 
 ## Keys
 
