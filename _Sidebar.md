@@ -1,18 +1,27 @@
 <!-- * Top-level Sidebar -->
 ## Wiki Sidebar
-- [Artwork Tables](Table-Group-1-Artwork)
+- [Tables: Artwork](tables/artwork_tables/100-artwork-summary.md)
 
 ---
-- [People/Organizations Tables](people_organizations_tables/Table-Group-2-People-Organizations)
+- [Tables: People/Organizations](tables/people_organizations_tables/200-people-organizations-summary.md)
 
 ---
-- [Exhibitions Tables](exhibition_tables/Table-Group-3-Exhibitions)
+- [Tables: Exhibitions](tables/exhibitions_tables/300-exhibitions-summary.md)
 
 ---
-- [Publications Tables](publication_tables/Table-Group-4-Publications)
+- [Table: Publications](tables/publication_tables/400-publications-summary.md)
 
 ---
-- [Images Tables](image_tables/Table-Group-5-Images)
+- [Tables: Images](tables/image_tables/500-images-summary.md)
+
+---
+- [Enums](enums/enums.md)
 
 ---
 - [Functions](#)
+
+---
+- [Triggers](#)
+
+---
+- [Views](#)
