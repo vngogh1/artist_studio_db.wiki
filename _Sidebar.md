@@ -1,21 +1,21 @@
 <!-- * Top-level Sidebar -->
 ## Wiki Sidebar
-- [Tables: Artwork](100-artwork-summary.md)
+- [Tables: Artwork](100-artwork-summary)
 
 ---
-- [Tables: People/Organizations](200-people-organizations-summary.md)
+- [Tables: People/Organizations](200-people-organizations-summary)
 
 ---
-- [Tables: Exhibitions](300-exhibitions-summary.md)
+- [Tables: Exhibitions](300-exhibitions-summary)
 
 ---
-- [Table: Publications](400-publications-summary.md)
+- [Table: Publications](400-publications-summary)
 
 ---
-- [Tables: Images](500-images-summary.md)
+- [Tables: Images](500-images-summary)
 
 ---
-- [Enums](enums.md)
+- [Enums](enums)
 
 ---
 - [Functions](#)
