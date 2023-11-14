@@ -15,9 +15,9 @@ This table is intended to define various roles by organizations as they relate t
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
-| `id` | INT | Unique identifier for the role | Auto-increment by one from the previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier for the role | Auto-increment (+1) from the previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
 | `role` | VARCHAR(100) | The role of the organization in relation to the publication | NOT NULL | | |
 | `description` | TEXT | A textual description of the role | | | |
 

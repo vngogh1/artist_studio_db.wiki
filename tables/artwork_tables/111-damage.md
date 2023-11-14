@@ -1,51 +1,39 @@
-# Artwork Damage Table
+# Damage Table
 
+The `damage` table records incidents of damage to a particular artwork or edition piece and provides information on when, where, and how the damage occurred, as well as the estimated and actual costs of repair.  
 ![table ERD](assets/erd_images/damage_ERD.png)  
- Table description
 
 ## Keys
 
-PRIMARY KEY: `id` referenced in  tables
-- [`artwork`](#) (1:N)- brief description
-- [`edition`](#) (1:N)- brief description
+**PRIMARY KEY**: `id` is not referenced in any other tables
 
-FOREIGN KEYS:  
-- `artwork_id` references [`artwork.id`](#) (1:0..1)- brief description 
-- `edition_id` references [`edition.id`](#) (1:0..1)- brief description
+**FOREIGN KEYS**:
 
-## Fields:
-| Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
-| ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
-| `id` | INT | Unique identifier for the damage record | Auto-increment by one from previous record's `id` | Primary Key | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation of the damage record |  |  | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update to the damage record |  |  | CURRENT_TIMESTAMP |
-| `artwork_id` | INT | Foreign key referencing the artwork |  | Foreign Key |  |
-| `edition_id` | INT | Foreign key referencing the edition |  | Foreign Key |  |
-| `damage` | TEXT | A short description of the damage |  |  |  |
-| `date_reported` | DATE | The date when the damage was reported | NOT NULL |  |  |
-| `date_occurred` | DATE | The date when the damage occurred |  |  |  |
-| `is_restorable` | BOOLEAN | Indicates if the damage is restorable |  |  |  |
-| `date_repaired` | DATE | The date when the damage was repaired |  |  |  |
-| `estimated_cost` | NUMERIC(10, 2) | Estimated cost of repair | `CHECK (estimated_cost >= 0)` |  |  |
-| `actual_cost` | NUMERIC(10, 2) | Actual cost of repair | `CHECK (actual_cost >= 0)` |  |  |
-| `notes` | TEXT | Additional notes regarding the damage |  |  |  ||
+- `artwork_id` references [`artwork.id`](101-artwork) (1:0..1)- brief description
+- `edition_id` references [`edition.id`](108-edition) (1:0..1)- brief description
 
+## Fields
 
+| Field Name       | Data Type      | Description                             | Constraints / Validations | Keys | Indexed | Default Value     |
+|------------------|----------------|-----------------------------------------|---------------------------|------|---------|-------------------|
+| `id`             | INT            | Unique identifier for the damage record | Auto-increment (+1)       | PK   | Indexed | Auto-increment    |
+| `created_at`     | TIMESTAMP (TZ) | Date and time of creation               |                           |      |         | CURRENT_TIMESTAMP |
+| `updated_at`     | TIMESTAMP (TZ) | Date and time of update                 |                           |      |         | CURRENT_TIMESTAMP |
+| `artwork_id`     | INT            | Foreign key referencing the artwork     |                           | FK   | Indexed |                   |
+| `edition_id`     | INT            | Foreign key referencing the edition     |                           | FK   | Indexed |                   |
+| `damage`         | TEXT           | A short description of the damage       |                           |      |         |                   |
+| `date_reported`  | DATE           | The date when the damage was reported   | NOT NULL                  |      |         |                   |
+| `date_occurred`  | DATE           | The date when the damage occurred       |                           |      |         |                   |
+| `is_restorable`  | BOOLEAN        | Indicates if the damage is restorable   |                           |      |         |                   |
+| `date_repaired`  | DATE           | The date when the damage was repaired   |                           |      |         |                   |
+| `estimated_cost` | NUMERIC(10, 2) | Estimated cost of repair                | estimated_cost >= 0       |      |         |                   |
+| `actual_cost`    | NUMERIC(10, 2) | Actual cost of repair                   | actual_cost >= 0          |      |         |                   |
+| `notes`          | TEXT           | Additional notes regarding the damage   |                           |      |         |                   |
 
+## Table validations and constraints
 
-### Table validations and constraints:  
 - Either `artwork_id` or `edition_id` must be present, and the other must be null.
- 
-### Added indexes:  
-- none
 
-## Usage Scenarios:
-TBD... A quick section or examples that show typical queries or operations involving the table. 
+## FAQ
 
-## FAQ:
 TBD... Commonly misunderstood points or areas of confusion.
-## Record Lifecycle:
-TBD.. A brief mention of how records are generally added, updated, and deleted
-
----
-### Change log:

@@ -19,8 +19,8 @@ The `exhibitions_people` table is a junction table that establishes a many-to-ma
 | `exhibition_id` | INT | Identifier for the exhibition | NOT NULL, Foreign Key: `exhibitions.id` | PK, FK | |
 | `person_id` | INT | Identifier for the person | NOT NULL, Foreign Key: `people.id` | PK, FK | |
 | `role_id` | INT | Identifier for the role of the person in the exhibition | NOT NULL, Foreign Key: `exhibitions_people_roles.id` | PK, FK | |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time the record was created | | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time the record was last updated | | | CURRENT_TIMESTAMP |
+| `created_at` | TIMESTAMP (TZ) | Date and time the record was created | | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time the record was last updated | | | CURRENT_TIMESTAMP |
 
 ## Table validations and constraints
 

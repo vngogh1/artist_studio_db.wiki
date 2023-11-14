@@ -17,8 +17,8 @@ The `artwork_models` table establishes a many-to-many relationship between artwo
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
 | `model_id` | INT | Reference to the model (person) | NOT NULL | FK, PK | |
 | `artwork_id` | INT | Reference to the artwork | NOT NULL | FK, PK | |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time the record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time the record was last updated | Auto updates with update_updated_at_column trigger | | CURRENT_TIMESTAMP |
+| `created_at` | TIMESTAMP (TZ) | Date and time the record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time the record was last updated | Auto updates with update_updated_at_column trigger | | CURRENT_TIMESTAMP |
 
 ## Table validations and constraints
 

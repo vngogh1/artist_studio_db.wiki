@@ -23,9 +23,9 @@
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
-| `id` | INT | Unique identifier for each person | Auto-increment by one from previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time the person's record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time the person's record was last updated | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier for each person | Auto-increment (+1) from previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Date and time the person's record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time the person's record was last updated | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
 | `first_name` | VARCHAR(100) | First name of the person | NOT NULL | | |
 | `last_name` | VARCHAR(100) | Last name of the person | NOT NULL | | |
 

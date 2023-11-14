@@ -18,9 +18,9 @@ The `exhibitions` table holds information about various art exhibitions. It incl
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 |------------|-----------|-------------|---------------------------|------|---------------|
-| `id` | INT | Unique identifier | Auto-increment by one from previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier | Auto-increment (+1) from previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
 | `title` | VARCHAR(255) | Title of the exhibition | NOT NULL | | |
 | `type` | exhibition_type | Type of the exhibition (solo, group, etc.) | NOT NULL | | 'group' |
 | `include_short_bib` | BOOLEAN | Indicates if a short bibliography is included | NOT NULL | | TRUE |

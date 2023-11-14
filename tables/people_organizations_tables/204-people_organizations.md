@@ -18,8 +18,8 @@ The `people_organizations` table creates a many-to-many relationship between `pe
 |------------------|-----------------------------|--------------------------------------|--------------------------------|--------------|-------------------|
 | `people_id`      | INT                         | Reference to a person                | NOT NULL                        | PK, FK       |                   |
 | `org_location_id`| INT                         | Reference to an organization location| NOT NULL                        | PK, FK       |                   |
-| `created_at`     | TIMESTAMP WITH TIME ZONE    | Date and time of creation            | Auto: current timestamp         |              | CURRENT_TIMESTAMP |
-| `updated_at`     | TIMESTAMP WITH TIME ZONE    | Date and time of last update         | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
+| `created_at`     | TIMESTAMP (TZ)    | Date and time of creation            | Auto: current timestamp         |              | CURRENT_TIMESTAMP |
+| `updated_at`     | TIMESTAMP (TZ)    | Date and time of last update         | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
 | `role`           | VARCHAR (100)               | The role of the person in the organization | NOT NULL               |              |                   |
 
 ## Table validations and constraints

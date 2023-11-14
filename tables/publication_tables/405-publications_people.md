@@ -19,8 +19,8 @@ The `publications_people` table establishes a many-to-many relationship between 
 | `publication_id` | INT | Identifier for the publication | NOT NULL | FK | |
 | `person_id` | INT | Identifier for the person | NOT NULL | FK | |
 | `role_id` | INT | Identifier for the role of the person in the publication | NOT NULL | FK | |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | | | CURRENT_TIMESTAMP |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | | | CURRENT_TIMESTAMP |
 
 ## Table validations and constraints
 

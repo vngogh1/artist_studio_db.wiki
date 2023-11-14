@@ -21,8 +21,8 @@ The `org_locations` table stores information about various organizational locati
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 |------------|-----------|-------------|---------------------------|------|---------------|
 | `id` | INT | Unique identifier for the organization location | Auto-increment | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Timestamp when the record was created | | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Timestamp when the record was last updated | | | CURRENT_TIMESTAMP |
+| `created_at` | TIMESTAMP (TZ) | Timestamp when the record was created | | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Timestamp when the record was last updated | | | CURRENT_TIMESTAMP |
 | `organization_id` | INT | The identifier for the organization to which the location belongs | NOT NULL, Foreign Key: `organizations.id` | Foreign Key | |
 | `name` | VARCHAR(255) | The name of the location; defaults to the name of the organization if left blank | | | |
 

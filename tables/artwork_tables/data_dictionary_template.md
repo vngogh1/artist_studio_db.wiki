@@ -18,9 +18,9 @@
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
-| `id` | INT | Unique identifier | Auto-increment by one from previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier | Auto-increment (+1) from previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
 | `demofield1` | CHAR(14) | A description | NOT NULL, UNIQUE | | |
 | `demofield2` | VARCHAR(255) | A description | NOT NULL | | "Untitled" |
 | `demofield3` | INT | A description | Optional Foreign Key: `series.id` | Foreign Key | |

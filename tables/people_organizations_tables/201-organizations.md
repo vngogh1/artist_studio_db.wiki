@@ -18,9 +18,9 @@ None
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
-| `id` | INT | Unique identifier for each organization | Auto-increment by one from previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Record creation timestamp | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Record last update timestamp | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier for each organization | Auto-increment (+1) from previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Record creation timestamp | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Record last update timestamp | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
 | `name` | VARCHAR(255) | The name of the organization | NOT NULL, UNIQUE | | |
 | `description` | TEXT | A text describing the organization | | | |
 

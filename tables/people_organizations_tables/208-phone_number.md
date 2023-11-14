@@ -18,9 +18,9 @@ The Phone Numbers table stores contact information for individuals and organizat
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
-| `id` | INT | Unique identifier for each phone number record | Auto-increment by one from previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time when the phone number record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time when the phone number record was last updated | Auto updates with current timestamp on record modification | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier for each phone number record | Auto-increment (+1) from previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Date and time when the phone number record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time when the phone number record was last updated | Auto updates with current timestamp on record modification | | CURRENT_TIMESTAMP |
 | `person_id` | INT | Reference to the person associated with the phone number | Optional Foreign Key: `people.id` | Foreign Key | |
 | `org_location_id` | INT | Reference to the organization location associated with the phone number | Optional Foreign Key: `org_locations.id` | Foreign Key | |
 | `phone_number` | VARCHAR(255) | The actual phone number | NOT NULL, UNIQUE | | |

@@ -18,8 +18,8 @@ The `publications_exhibitions` table captures the relationships between publicat
 | --- | --- | --- | --- | --- | --- |
 | `publication_id` | INT | Identifier for the publication | NOT NULL | PK, FK | |
 | `exhibition_id` | INT | Identifier for the exhibition | NOT NULL | PK, FK | |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | | | CURRENT_TIMESTAMP |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | | | CURRENT_TIMESTAMP |
 | `type` | pub_ex_type | Type of the publication-exhibition relationship | NOT NULL | | 'catalog' |
 
 ## Table validations and constraints

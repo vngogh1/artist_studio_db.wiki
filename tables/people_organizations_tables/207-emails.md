@@ -16,9 +16,9 @@ The `emails` table is responsible for storing email addresses that are related t
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
-| `id` | INT | Unique identifier for each email | Auto-increment by one from previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time the email record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time the email record was last updated | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier for each email | Auto-increment (+1) from previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Date and time the email record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time the email record was last updated | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
 | `person_id` | INT | ID of the person associated with the email | Optional Foreign Key: `people.id` | FK | |
 | `org_location_id` | INT | ID of the organization location associated with the email | Optional Foreign Key: `org_locations.id` | FK | |
 | `email` | VARCHAR(255) | The email address | NOT NULL, UNIQUE | | |

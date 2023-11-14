@@ -22,8 +22,8 @@ The `publications_organizations` table maps the many-to-many relationships betwe
 | `publication_id` | INT | Foreign key to publications | NOT NULL | PK, FK | |
 | `organization_id` | INT | Foreign key to organizations | NOT NULL | PK, FK | |
 | `role_id` | INT | Foreign key to publications_organizations_roles | NOT NULL | PK, FK | |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | | | CURRENT_TIMESTAMP |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | | | CURRENT_TIMESTAMP |
 
 ## Table validations and constraints
 

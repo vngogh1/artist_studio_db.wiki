@@ -17,8 +17,8 @@ The `exhibitions_artworks` table serves as a junction between exhibitions and ar
 |------------|-----------|-------------|---------------------------|------|---------------|
 | `exhibition_id` | INT | Reference to the exhibition | Foreign Key: `exhibitions.id` | PK, FK | |
 | `artwork_id` | INT | Reference to the artwork | Foreign Key: `artwork.id` | PK, FK | |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
 
 ## Table validations and constraints
 

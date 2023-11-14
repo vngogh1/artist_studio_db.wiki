@@ -17,9 +17,9 @@ The `addresses` table is designed to store postal addresses for individuals (`pe
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 |---|---|---|---|---|---|
-| `id` | INT | Unique identifier for the address record | Auto-increment by one from previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | Auto updates with current timestamp | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier for the address record | Auto-increment (+1) from previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | Auto updates with current timestamp | | CURRENT_TIMESTAMP |
 | `person_id` | INT | Foreign key to people table | Optional Foreign Key: `people.id` | Foreign Key | |
 | `org_location_id` | INT | Foreign key to org_locations table | Optional Foreign Key: `org_locations.id` | Foreign Key | |
 | `address_type` | VARCHAR(100) | Type of address | NOT NULL | | 'main' |

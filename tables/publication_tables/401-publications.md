@@ -18,9 +18,9 @@ The `publications` table stores records of various types of publications such as
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
-| `id` | INT | Unique identifier for each publication | Auto-increment by one from previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time the publication record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time the publication record was last updated | Auto updates with current timestamp | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier for each publication | Auto-increment (+1) from previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Date and time the publication record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time the publication record was last updated | Auto updates with current timestamp | | CURRENT_TIMESTAMP |
 | `title` | VARCHAR(255) | Title of the publication | NOT NULL | | |
 | `pub_date` | DATE | Publication date | NOT NULL | | |
 | `pages` | VARCHAR(20) | Number of pages or page range | | | |

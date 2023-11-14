@@ -19,8 +19,8 @@ The Images Artwork table is designed to associate images with specific artworks.
 |------------|-----------|-------------|---------------------------|------|---------------|
 | `image_id` | INT | Foreign key to the images table | References `images.id` | PK, FK | |
 | `artwork_id` | INT | Foreign key to the artworks table | References `artworks.id` | PK, FK | |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
 | `is_main_image` | BOOLEAN | Indicates if the image is the main image | NOT NULL, DEFAULT FALSE | | FALSE |
 | `caption` | TEXT | Caption describing the image | | | |
 

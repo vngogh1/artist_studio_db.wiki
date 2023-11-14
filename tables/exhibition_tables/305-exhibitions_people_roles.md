@@ -15,9 +15,9 @@ This table holds the names of roles that people can assume in exhibitions, such 
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 |------------|-----------|-------------|---------------------------|------|---------------|
-| `id` | INT | Unique identifier | Auto-increment by one from previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier | Auto-increment (+1) from previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | Auto updates with [`update_updated_at_column`](#) trigger | | CURRENT_TIMESTAMP |
 | `role` | VARCHAR(100) | Name of the role | NOT NULL | | |
 | `description` | TEXT | Description of the role | | | |
 

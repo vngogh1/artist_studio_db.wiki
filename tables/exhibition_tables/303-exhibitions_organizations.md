@@ -17,8 +17,8 @@ The `exhibitions_organizations` table links organizations and exhibitions, parti
 |------------|-----------|-------------|---------------------------|------|---------------|
 | `exhibition_id` | INT | Reference to the exhibition | NOT NULL, Foreign Key: `exhibitions.id` | PK, FK | |
 | `org_location_id` | INT | Reference to the organization's location | NOT NULL, Foreign Key: `org_locations.id` | PK, FK | |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | | | CURRENT_TIMESTAMP |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | | | CURRENT_TIMESTAMP |
 | `opening_date` | DATE | Date when the exhibition opens at the organization | NOT NULL | | |
 | `closing_date` | DATE | Date when the exhibition closes at the organization | CHECK (closing_date >= opening_date) | | |
 | `is_primary` | BOOLEAN | Indicates if this is the primary organization for the exhibition | NOT NULL | | FALSE |

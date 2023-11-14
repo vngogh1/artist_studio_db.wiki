@@ -18,8 +18,8 @@ This table is designed to create a many-to-many relationship between publication
 | --- | --- | --- | --- | --- | --- |
 | `artwork_id` | INT | Foreign key to artwork table | Must reference an existing `artwork.id` | PK, FK | |
 | `publication_id` | INT | Foreign key to publications table | Must reference an existing `publications.id` | PK, FK | |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time of last update | Auto updates with `update_updated_at_column` trigger | | CURRENT_TIMESTAMP |
+| `created_at` | TIMESTAMP (TZ) | Date and time of creation | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time of last update | Auto updates with `update_updated_at_column` trigger | | CURRENT_TIMESTAMP |
 | `page_number` | INT | Page number where the artwork is featured | | | |
 
 ## Table validations and constraints

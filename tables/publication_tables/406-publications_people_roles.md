@@ -13,9 +13,9 @@ This table stores the different roles that people can have in relation to public
 
 | Field Name | Data Type | Description | Constraints / Validations | Keys | Default Value |
 | ---------- | --------- | ----------- | ------------------------- | ---- | ------------- |
-| `id` | INT | Unique identifier for the role | Auto-increment by one from previous record's `id` | PK | Auto-increment |
-| `created_at` | TIMESTAMP WITH TIME ZONE | Date and time the role record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
-| `updated_at` | TIMESTAMP WITH TIME ZONE | Date and time the role record was last updated | Auto updates with current timestamp upon row update | | CURRENT_TIMESTAMP |
+| `id` | INT | Unique identifier for the role | Auto-increment (+1) from previous record's `id` | PK | Auto-increment |
+| `created_at` | TIMESTAMP (TZ) | Date and time the role record was created | Auto: current timestamp | | CURRENT_TIMESTAMP |
+| `updated_at` | TIMESTAMP (TZ) | Date and time the role record was last updated | Auto updates with current timestamp upon row update | | CURRENT_TIMESTAMP |
 | `role` | VARCHAR(100) | The name of the role | NOT NULL | | |
 | `description` | TEXT | Detailed description of the role |  | | |
 
